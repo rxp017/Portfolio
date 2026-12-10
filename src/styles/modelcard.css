@@ -370,9 +370,3 @@
     border: 0;
   }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .mc__caret {
-    animation: none;
-  }
-}

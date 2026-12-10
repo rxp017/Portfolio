@@ -286,12 +286,12 @@
   gap: 8px;
 }
 
-/* Mobile / Reduced Motion Stacked Checkpoints */
+/* Mobile Stacked Checkpoints */
 .work__mobile-stack {
   display: none;
 }
 
-@media (max-width: 899px), (prefers-reduced-motion: reduce) {
+@media (max-width: 899px) {
   .work__stage {
     min-height: auto;
     padding-top: 64px;

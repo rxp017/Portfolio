@@ -6,7 +6,7 @@ export const BREAKPOINTS = {
 };
 
 export function prefersReducedMotion() {
-  return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  return false;
 }
 
 export function isTouchDevice() {

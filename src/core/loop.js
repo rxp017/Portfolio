@@ -19,7 +19,8 @@ export function initLoop() {
       autoRaf: false,
       lerp: 0.1,
       smoothWheel: true,
-      touchMultiplier: 1.1
+      touchMultiplier: 1.1,
+      respectReducedMotion: false
     });
     lenis.on('scroll', (e) => {
       lastVelocity = e?.velocity ?? 0;

@@ -451,12 +451,3 @@ body {
   align-items: center;
   justify-content: center;
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .neuron-mask--spin {
-    animation: none;
-  }
-  .cursor-badge {
-    display: none;
-  }
-}

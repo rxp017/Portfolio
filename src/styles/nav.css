@@ -413,9 +413,3 @@
     grid-template-columns: 1fr auto;
   }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .ctx-cell.is-head {
-    animation: none;
-  }
-}
