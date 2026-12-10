@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="en" data-loading="true">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rajashekar Reddy | AI/ML Systems Engineer &amp; Creative Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Rajashekar Reddy Danda, AI/ML Systems Engineer and Creative Developer in Hyderabad building local-first voice agents, verification engines, and tactile web experiences."
+    />
+    <meta property="og:title" content="Rajashekar Reddy | AI/ML Systems Engineer & Creative Developer" />
+    <meta
+      property="og:description"
+      content="Local-first AI infrastructure, verification engines, and tactile web engineering. Proof, not adjectives."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0E0E0C" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFB21A'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial Narrow,Arial,sans-serif' font-weight='900' font-size='34' fill='%230E0E0C'%3ERR%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <!-- 4% Film Grain Overlay -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Tokenizer BPE Loader -->
+    <div id="tok-loader" class="tok-loader" aria-hidden="true">
+      <div id="tok-loader-prompt" class="tok-loader__prompt">&gt; load rajashekar-reddy</div>
+      <div id="tok-loader-boxes" class="tok-loader__boxes"></div>
+      <div class="tok-loader__status">
+        <div class="tok-loader__meta">
+          <span id="tok-loader-pct" class="led tok-loader__pct">LOADING WEIGHTS 000%</span>
+          <span class="mono tok-loader__file">RR-2028.GGUF</span>
+        </div>
+        <div id="tok-loader-bar" class="tok-bar"></div>
+      </div>
+    </div>
+
+    <!-- Fixed Context-Window Navigation Bar (visible from start) -->
+    <header id="site-nav" class="site-nav" role="banner">
+      <div class="nav__bar">
+        <a href="#home" class="nav__brand" data-scroll-to="#home" aria-label="Rajashekar Reddy, return to top">
+          <span class="nav__monogram" aria-hidden="true">RR</span>
+          <span class="nav__brand-text">
+            <span class="nav__wordmark">RAJASHEKAR</span>
+            <span class="nav__sub">AI/ML SYSTEMS · CREATIVE DEV</span>
+          </span>
+        </a>
+
+        <div class="nav__center" aria-label="Active section">
+          <span id="nav-index" class="led nav__index" aria-live="polite">01</span>
+          <span class="nav__divider" aria-hidden="true"></span>
+          <span id="nav-chapter" class="nav__chapter">FORWARD PASS</span>
+        </div>
+
+        <div class="nav__right">
+          <a
+            id="nav-github"
+            href="https://github.com/rxp017"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="nav__ext"
+            data-scramble-hover
+            data-cursor="GITHUB ↗"
+          >
+            GITHUB ↗
+          </a>
+          <span id="nav-ctx" class="led nav__ctx" aria-label="Context window progress">CTX 000/128</span>
+          <button
+            type="button"
+            id="nav-burger"
+            class="nav__burger"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+            aria-label="Open chapter menu"
+            data-cursor="CHAPTERS"
+          >
+            <span class="nav__burger-lines" aria-hidden="true">
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <div id="nav-ctx-strip" class="nav__ctx-strip" aria-label="Context window chapter strip"></div>
+    </header>
+
+    <!-- Full-Screen Ink Menu Overlay -->
+    <nav id="nav-menu" class="nav-menu" aria-label="Site chapters" hidden>
+      <ol id="nav-menu-list" class="nav-menu__list"></ol>
+      <div class="nav-menu__footer">
+        <div class="nav-menu__status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="menu-avail" class="mono">AVAILABLE 2026-2027</span>
+          <span class="mono" style="color: var(--muted-on-ink);">·</span>
+          <span id="menu-ist" class="mono">HYDERABAD --:-- IST</span>
+        </div>
+        <div class="nav-menu__links">
+          <a
+            id="menu-github"
+            href="https://github.com/rxp017"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--sm"
+            data-scramble-hover
+          >
+            GITHUB ↗
+          </a>
+          <a
+            id="menu-linkedin"
+            href="https://www.linkedin.com/in/rajashekar-reddy-danda/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--sm"
+            data-scramble-hover
+          >
+            LINKEDIN ↗
+          </a>
+          <button type="button" id="menu-copy-email" class="btn btn--amber btn--sm">
+            COPY EMAIL
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <!-- 01. HOME: FORWARD PASS (3D NEURAL LAYER TUNNEL + SPIRALING TOKEN HELIX) -->
+      <section id="home" class="fp" data-chapter="01" data-title="FORWARD PASS" aria-labelledby="hero-h1">
+        <div id="fp-stage" class="fp__stage">
+          <canvas id="fp-dither" class="fp__dither" aria-hidden="true"></canvas>
+
+          <!-- 3D Tunnel Rig + Camera -->
+          <div id="fp-rig" class="fp__rig">
+            <div id="fp-cam" class="fp__cam">
+              <div id="fp-frames" class="fp__frames" aria-hidden="true"></div>
+              <div id="fp-streaks" class="fp__streaks" aria-hidden="true"></div>
+              <div id="fp-helix" class="fp__helix" aria-label="Spiraling technical stack and proof cards"></div>
+
+              <!-- Output Plane at end of Forward Pass -->
+              <div id="fp-output" class="fp__output">
+                <div class="fp-output__head">
+                  <span class="led">OUTPUT · 12 TOKENS · 0.41 S</span>
+                  <span class="mono" style="color: var(--muted-on-ink);">RTX 3070 · LOCAL WEIGHTS</span>
+                </div>
+                <div class="fp-output__grid">
+                  <div>
+                    <p id="fp-output-words" class="fp-output__words">
+                      I BUILD AI THAT RUNS ON YOUR OWN HARDWARE AND SHOWS ITS WORK.
+                    </p>
+                    <div class="fp-output__ctas">
+                      <a href="#work" class="btn btn--amber" data-jump="work" data-cursor="CHECKPOINTS">
+                        SEE CHECKPOINTS
+                      </a>
+                      <a href="#contact" class="btn" data-jump="contact" data-cursor="PROMPT">
+                        SEND A PROMPT
+                      </a>
+                    </div>
+                  </div>
+                  <div class="halftone fp-output__gpu">
+                    <div id="fp-gpu-plate" class="halftone__plate">
+                      <img src="./img/gpu.jpg" alt="Desktop GPU studio prop" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2D Opening Title Card (sucks into tunnel on scroll 0 -> 0.12) -->
+          <div id="fp-title-card" class="fp__title-card">
+            <div id="fp-prompt" class="fp__prompt">&gt; who is rajashekar?</div>
+            <h1 id="hero-h1" class="fp__h1">RAJASHEKAR REDDY</h1>
+            <p id="fp-sub" class="fp__sub">
+              AI/ML SYSTEMS ENGINEER &amp; CREATIVE DEVELOPER · HYDERABAD · HITAM 2028
+            </p>
+            <div id="fp-cue" class="fp__cue mono">
+              <span>SCROLL TO RUN A FORWARD PASS</span>
+              <span class="fp__cue-bar" aria-hidden="true">
+                <span></span><span></span><span></span><span></span>
+                <span></span><span></span><span></span><span></span>
+              </span>
+            </div>
+          </div>
+
+          <!-- 2D Bottom Forward-Pass Telemetry HUD -->
+          <div id="fp-hud" class="fp__hud" aria-hidden="true">
+            <div class="fp-hud__left">
+              <span id="fp-hud-num" class="led fp-hud__num">LAYER 01/07</span>
+              <span id="fp-hud-layer" class="mono fp-hud__layer">TOKENIZER</span>
+            </div>
+            <div id="fp-hud-bar" class="fp-hud__bar"></div>
+            <div class="fp-hud__right">
+              <span id="fp-hud-tps" class="led">41 TOK/S</span>
+              <span id="fp-hud-tokens" class="mono" style="color: var(--muted-on-ink);">TOKENS 000</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02. MODEL CARD (PUNCHED-CARD SPEC SHEET ON PAPER) -->
+      <section
+        id="model-card"
+        class="modelcard punched"
+        data-chapter="02"
+        data-title="MODEL CARD"
+        aria-labelledby="mc-heading"
+      >
+        <div class="mc__wrap">
+          <div class="mc__head">
+            <div>
+              <span class="mono mc__kicker">MODEL CARD</span>
+              <h2 id="mc-heading" class="disp mc__title" data-no-split>
+                RAJASHEKAR-REDDY<span id="mc-ver" class="mc__ver">v2028</span>
+              </h2>
+            </div>
+            <div id="mc-stamp" class="mc__stamp">AVAILABLE 2026-2027</div>
+          </div>
+
+          <div id="mc-meta" class="mc__meta-strip">
+            License: hire-me · Base: Hyderabad, India · Weights: open to AI/ML &amp; backend internships
+          </div>
+
+          <dl class="mc__dl">
+            <div class="mc__row">
+              <dt>Architecture</dt>
+              <dd>I'm human. B.Tech CSE (AI &amp; ML) at HITAM, Hyderabad. Class of 2028.</dd>
+            </div>
+            <div class="mc__row">
+              <dt>Training data</dt>
+              <dd>I've shipped 8 systems, done 2 internships, built through a stack of hackathons, and read a lot of other people's READMEs.</dd>
+            </div>
+            <div class="mc__row">
+              <dt>Intended use</dt>
+              <dd>I build local-first AI infrastructure, verification engines, and tactile web experiences.</dd>
+            </div>
+            <div class="mc__row">
+              <dt>Out of scope</dt>
+              <dd>I don't do hype decks, logo walls, or the word "revolutionary".</dd>
+            </div>
+            <div class="mc__row">
+              <dt>Known limitations</dt>
+              <dd>I will ask for your benchmark before agreeing with you.</dd>
+            </div>
+            <div class="mc__row">
+              <dt>Collaborators</dt>
+              <dd>Bhargav, Rohith, and Team 6 (A. Akshaya, D. Sowmya, G. Teja Sathya). I credit them wherever they did the work.</dd>
+            </div>
+          </dl>
+
+          <div class="mc__eval">
+            <div class="mc__eval-head">
+              <span class="mono">EVAL RESULTS</span>
+              <span id="mc-checks" class="mono mc__checks">0 / 4 CHECKS</span>
+            </div>
+            <table class="mc__eval-table">
+              <thead>
+                <tr>
+                  <th scope="col">PRINCIPLE</th>
+                  <th scope="col">SCORE</th>
+                  <th scope="col">NOTES</th>
+                </tr>
+              </thead>
+              <tbody id="mc-eval-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03. WORK: CHECKPOINTS (DIFFUSION DENOISING STAGE + EXPERIMENTAL BRANCHES) -->
+      <section id="work" class="work-sec" data-chapter="03" data-title="CHECKPOINTS" aria-labelledby="work-title">
+        <div id="work-stage" class="work__stage">
+          <canvas id="work-dither" class="work__dither" aria-hidden="true"></canvas>
+
+          <div class="work__top container">
+            <div class="work__kicker mono">
+              <span class="neuron-mask" aria-hidden="true"></span>
+              <span>WORK · 8 CHECKPOINTS</span>
+            </div>
+
+            <div class="work__meter">
+              <div class="led work__counter" aria-live="polite">
+                <span id="work-odo">01</span>/08
+              </div>
+              <div id="work-segments" class="work__segments" aria-hidden="true"></div>
+            </div>
+          </div>
+
+          <!-- Desktop Pinned 3-Column Stage -->
+          <div class="work__grid container" id="work-grid" tabindex="0" aria-label="Project checkpoints. Use arrow keys or scroll to switch, Enter to inspect.">
+            <ul id="ckpt-list" class="ckpt-list" aria-label="Project checkpoints list"></ul>
+
+            <div class="work__center">
+              <button
+                type="button"
+                id="work-viewfinder"
+                class="work__stage-frame"
+                aria-label="Open active project case file"
+                data-cursor="OPEN CASE"
+              >
+                <div class="work__stage-bar">
+                  <span id="work-filename" class="mono work__filename">CKPT-01_OMNICALL-V2.PY</span>
+                  <span id="work-denoise" class="led work__denoise">DENOISED 01/07</span>
+                </div>
+                <div class="halftone work__img-wrap" id="work-img-wrap">
+                  <div id="work-plate" class="halftone__plate">
+                    <canvas id="work-canvas" role="img" aria-label="OmniCall v2 studio prop"></canvas>
+                  </div>
+                </div>
+              </button>
+
+              <h2 id="work-title" class="work__title" data-no-split>OMNICALL V2</h2>
+
+              <div class="work__meta-line mono">
+                <span id="work-kind">VOICE AI · SYSTEMS</span>
+                <span id="work-year">2026</span>
+                <span id="work-credit" class="work__credit-line">CO-BUILT WITH BHARGAV</span>
+              </div>
+
+              <button type="button" id="work-open-btn" class="btn btn--amber" data-cursor="CASE FILE">
+                OPEN CASE FILE ↗
+              </button>
+            </div>
+
+            <aside class="eval-sheet" aria-label="Checkpoint stack summary">
+              <div class="eval-sheet__head">
+                <span class="mono">EVAL SHEET</span>
+                <span id="work-chart-type" class="led">STACKED BAR</span>
+              </div>
+              <ul id="work-stack-preview" class="eval-sheet__stack"></ul>
+              <p id="work-tagline" class="eval-sheet__tagline"></p>
+            </aside>
+          </div>
+
+          <div class="work__controls-bar container">
+            <span class="mono" style="color: var(--muted-on-ink);">SCROLL · ← / → · ENTER TO OPEN CASE FILE</span>
+            <div class="work__arrows">
+              <button type="button" id="work-prev" class="btn btn--sm" aria-label="Previous checkpoint">← PREV</button>
+              <button type="button" id="work-next" class="btn btn--sm" aria-label="Next checkpoint">NEXT →</button>
+            </div>
+          </div>
+
+          <!-- Mobile / Reduced Motion Stacked View -->
+          <div id="work-mobile-stack" class="work__mobile-stack container"></div>
+        </div>
+
+        <!-- Experimental Branches (GitHub Lab) -->
+        <div class="branches container">
+          <div class="branches__head">
+            <h3 class="disp branches__title">EXPERIMENTAL BRANCHES</h3>
+            <span class="mono" style="color: var(--muted-on-ink);">PUBLIC GITHUB REPOS · RXP017 LAB</span>
+          </div>
+          <ol id="branches-list" class="branches__list" data-skew></ol>
+        </div>
+      </section>
+
+      <!-- 04. TRAINING RUN (4 EPOCHS + THREE.JS 3D LOSS LANDSCAPE) -->
+      <section id="training" class="training" data-chapter="04" data-title="TRAINING RUN" aria-labelledby="training-heading">
+        <div id="training-pin" class="training__pin">
+          <div class="training__left">
+            <div class="training__top">
+              <span class="mono">PROCESS · TRAINING RUN</span>
+              <span id="training-status" class="mono training__status">INITIALISING · LR 3e-4</span>
+            </div>
+
+            <div class="training__head-row">
+              <h2 id="training-heading" class="disp training__title">
+                FOUR EPOCHS.<br />THEN <span class="em">SHIP.</span>
+              </h2>
+              <span id="training-epoch" class="led training__epoch">EPOCH 01/04</span>
+            </div>
+
+            <div id="training-list" class="training__list"></div>
+
+            <div class="training__log">
+              <span class="mono" style="color: var(--muted-on-ink);">RUN LOG · R. REDDY</span>
+              <span class="training__quote">"Loss converged. Shipping."</span>
+            </div>
+          </div>
+
+          <div id="training-right" class="training__right">
+            <div id="training-scanline" class="training__scanline" aria-hidden="true"></div>
+            <canvas id="loss-canvas" class="training__canvas" aria-hidden="true"></canvas>
+
+            <!-- Animated SVG fallback for reduced motion, non-WebGL2, or ?no3d -->
+            <svg
+              id="loss-svg-fallback"
+              class="training__svg-fallback"
+              viewBox="0 0 400 320"
+              aria-hidden="true"
+              hidden
+            >
+              <g stroke="#0E0E0C" stroke-opacity="0.25" stroke-width="1" fill="none">
+                <line x1="30" y1="270" x2="370" y2="270" />
+                <line x1="30" y1="40" x2="30" y2="270" />
+                <line x1="30" y1="155" x2="370" y2="155" stroke-dasharray="4 4" />
+              </g>
+              <path
+                d="M 40 65 C 110 85, 145 215, 220 225 C 270 232, 315 245, 360 256"
+                fill="none"
+                stroke="#0E0E0C"
+                stroke-opacity="0.2"
+                stroke-width="3.5"
+              />
+              <path
+                id="loss-svg-path"
+                d="M 40 65 C 110 85, 145 215, 220 225 C 270 232, 315 245, 360 256"
+                fill="none"
+                stroke="#FFB21A"
+                stroke-width="3.5"
+              />
+              <circle id="loss-svg-ball" cx="40" cy="65" r="7" fill="#FFB21A" stroke="#0E0E0C" stroke-width="2" />
+            </svg>
+
+            <div class="training__hud-top">
+              <div class="training__readout-row">
+                <div class="training__readout-box">
+                  <span class="mono training__readout-label">VAL LOSS</span>
+                  <span id="training-loss" class="led training__readout-val">2.314</span>
+                </div>
+                <div class="training__readout-box">
+                  <span class="mono training__readout-label">STEP</span>
+                  <span id="training-step" class="led training__readout-val">000/200</span>
+                </div>
+              </div>
+              <div class="training__subhud">
+                <svg class="training__spark" viewBox="0 0 180 30" aria-hidden="true">
+                  <path
+                    d="M 4 5 C 32 7, 56 18, 92 21 C 124 24, 152 25, 176 26"
+                    fill="none"
+                    stroke="#262622"
+                    stroke-width="2"
+                  />
+                  <path
+                    id="training-spark-path"
+                    d="M 4 5 C 32 7, 56 18, 92 21 C 124 24, 152 25, 176 26"
+                    fill="none"
+                    stroke="#FFB21A"
+                    stroke-width="2.4"
+                  />
+                </svg>
+                <span id="training-hint" class="mono training__hint">SCROLL TO TRAIN ↓</span>
+              </div>
+            </div>
+
+            <div id="training-converged" class="training__converged" aria-hidden="true">CONVERGED</div>
+
+            <div class="training__hud-bottom">
+              <span class="mono" style="background: var(--paper); padding: 4px 8px; border: 1px solid var(--ink);">
+                GRADIENT DESCENT · 4-GAUSSIAN SURFACE
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 05. THE TOUR (HACKATHON GIG POSTER ON PUNCHED PAPER) -->
+      <section
+        id="tour"
+        class="tour punched"
+        data-chapter="05"
+        data-title="THE TOUR"
+        aria-labelledby="tour-heading"
+      >
+        <div class="container tour__inner">
+          <div class="tour__poster-head">
+            <div>
+              <span class="mono tour__kicker">PROOF OF ATTENDANCE · 2026</span>
+              <h2 id="tour-heading" class="disp tour__title">THE LOCAL-FIRST TOUR</h2>
+              <span class="led tour__year">2026</span>
+            </div>
+
+            <div id="tour-lanyard" class="halftone tour__prop">
+              <div class="halftone__plate">
+                <img src="./img/lanyard.jpg" alt="Conference lanyard badge studio photograph" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <ol id="tour-dates" class="tour__dates" data-skew></ol>
+
+          <div class="tour__footer mono">
+            <span>SUPPORTING ACT: SLEEP (CANCELLED)</span>
+            <span>NO REFUNDS. ALL BUILDS FINAL.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06. RECEIPTS (STICKY TALLY COLUMN + THERMAL RECEIPT PRINTER) -->
+      <section id="receipts" class="receipts-sec" data-chapter="06" data-title="RECEIPTS" aria-labelledby="receipts-heading">
+        <div class="container">
+          <h2 id="receipts-heading" class="sr-only">Verified credentials and receipts</h2>
+
+          <div class="receipts__layout">
+            <aside id="receipts-tally" class="receipts__tally" aria-label="Verified credential totals"></aside>
+
+            <div class="printer-slot">
+              <div class="printer-slot__bezel" aria-hidden="true">
+                <span class="printer-led-wrap">
+                  <span id="printer-led" class="printer-led"></span>
+                  <span id="printer-status" class="mono">READY · THERMAL PAPER</span>
+                </span>
+                <span class="mono" style="color: var(--muted-on-ink);">80MM · 203 DPI</span>
+              </div>
+              <div id="printer-feed" class="printer-feed">
+                <div id="thermal-receipt" class="thermal">
+                  <div class="thermal__head">
+                    <p class="thermal__store">RR-2028 GENERAL STORE · HYDERABAD</p>
+                    <p class="thermal__sub">CREDENTIAL LEDGER · NO LOGOS, NO SKILL BARS</p>
+                  </div>
+
+                  <div id="receipt-filters" class="thermal__filters" role="group" aria-label="Filter receipt items">
+                    <button type="button" class="receipt-filter is-active" data-filter="ALL" aria-pressed="true">[ALL]</button>
+                    <button type="button" class="receipt-filter" data-filter="INTERNSHIP" aria-pressed="false">[INTERNSHIP]</button>
+                    <button type="button" class="receipt-filter" data-filter="PROGRAM" aria-pressed="false">[PROGRAM]</button>
+                    <button type="button" class="receipt-filter" data-filter="HACKATHON" aria-pressed="false">[HACKATHON]</button>
+                    <button type="button" class="receipt-filter" data-filter="CERT" aria-pressed="false">[CERT]</button>
+                  </div>
+
+                  <ul id="thermal-items" class="thermal__items"></ul>
+
+                  <div class="thermal__totals">
+                    <div class="thermal__tot-row">
+                      <span>SUBTOTAL</span>
+                      <span id="thermal-subtotal">16 ITEMS</span>
+                    </div>
+                    <div class="thermal__tot-row">
+                      <span>ADJECTIVES USED</span>
+                      <span>0</span>
+                    </div>
+                    <div class="thermal__tot-row thermal__tot-row--grand">
+                      <span>TOTAL RECEIPTS</span>
+                      <span id="thermal-total">16 RECEIPTS</span>
+                    </div>
+                  </div>
+
+                  <div class="thermal__barcode" aria-hidden="true"></div>
+                  <p class="thermal__thanks">THANK YOU FOR SCROLLING</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07. CONTACT: SEND A PROMPT (SIX FIELDS + LIVE PROMPT TOKEN COUNTER) -->
+      <section id="contact" class="contact" data-chapter="07" data-title="SEND A PROMPT" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="contact__top">
+            <span class="mono">CONTACT</span>
+            <div class="contact__avail">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="mono">AVAILABLE 2026-2027</span>
+            </div>
+          </div>
+
+          <h2 id="contact-heading" class="disp contact__headline">
+            <span>SEND A PROMPT</span>
+            <span class="neuron-mask neuron-mask--spin" aria-hidden="true"></span>
+          </h2>
+
+          <div class="contact__grid">
+            <div class="contact__left">
+              <div id="contact-handset" class="halftone contact__prop" data-cursor="RING HOTLINE">
+                <div class="halftone__plate">
+                  <img src="./img/handset.jpg" alt="Corded telephone handset studio photograph" loading="lazy" />
+                </div>
+              </div>
+              <span class="mono contact__caption">FIG. 1 · THE HOTLINE. IT'S EMAIL.</span>
+              <a
+                id="brief-email-link"
+                href="mailto:rajashekarreddy99668@gmail.com"
+                class="contact__email"
+                data-cursor="MAILTO"
+              >
+                rajashekarreddy99668@gmail.com
+              </a>
+              <button
+                type="button"
+                id="copy-email-btn"
+                class="btn btn--sm"
+                style="width: fit-content;"
+                data-cursor="COPY EMAIL"
+              >
+                COPY EMAIL
+              </button>
+            </div>
+
+            <form id="brief-form" class="brief-form" novalidate>
+              <div class="brief-form__head">
+                <span class="mono">SYSTEM PROMPT · SIX FIELDS</span>
+                <span class="led brief-form__count" aria-live="polite">
+                  <span>PROMPT</span>
+                  <span id="brief-odo-count">0</span><span>/6</span>
+                  <span style="opacity: 0.5;">·</span>
+                  <span id="brief-tok-count">0 TOK</span>
+                </span>
+              </div>
+
+              <div class="field" data-field="name">
+                <label for="f-name" class="field__label">
+                  <span class="field__num">01</span>
+                  <span>NAME</span>
+                </label>
+                <div class="field__input-wrap">
+                  <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Your name" required />
+                </div>
+                <span class="field__error" role="alert"></span>
+              </div>
+
+              <div class="field" data-field="email">
+                <label for="f-email" class="field__label">
+                  <span class="field__num">02</span>
+                  <span>EMAIL</span>
+                </label>
+                <div class="field__input-wrap">
+                  <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@company.com" required />
+                </div>
+                <span class="field__error" role="alert"></span>
+              </div>
+
+              <div class="field" data-field="org">
+                <label for="f-org" class="field__label">
+                  <span class="field__num">03</span>
+                  <span>TEAM / ORG</span>
+                </label>
+                <div class="field__input-wrap">
+                  <input id="f-org" name="org" type="text" autocomplete="organization" placeholder="Lab, startup, or solo" required />
+                </div>
+                <span class="field__error" role="alert"></span>
+              </div>
+
+              <fieldset class="field" data-field="scope">
+                <legend class="field__label">
+                  <span class="field__num">04</span>
+                  <span>WHAT ARE WE BUILDING</span>
+                </legend>
+                <div class="radio-grid">
+                  <label class="radio-card"><input type="radio" name="scope" value="AI system" /><span>AI SYSTEM</span></label>
+                  <label class="radio-card"><input type="radio" name="scope" value="Voice agent" /><span>VOICE AGENT</span></label>
+                  <label class="radio-card"><input type="radio" name="scope" value="Web experience" /><span>WEB EXPERIENCE</span></label>
+                  <label class="radio-card"><input type="radio" name="scope" value="Research / eval" /><span>RESEARCH / EVAL</span></label>
+                  <label class="radio-card"><input type="radio" name="scope" value="Internship / role" /><span>INTERNSHIP / ROLE</span></label>
+                </div>
+                <span class="field__error" role="alert"></span>
+              </fieldset>
+
+              <fieldset class="field" data-field="timeline">
+                <legend class="field__label">
+                  <span class="field__num">05</span>
+                  <span>TIMELINE</span>
+                </legend>
+                <div class="radio-grid">
+                  <label class="radio-card"><input type="radio" name="timeline" value="Immediate" /><span>IMMEDIATE</span></label>
+                  <label class="radio-card"><input type="radio" name="timeline" value="1-2 months" /><span>1-2 MONTHS</span></label>
+                  <label class="radio-card"><input type="radio" name="timeline" value="2026-2027 Internship" /><span>2026-2027 INTERN</span></label>
+                  <label class="radio-card"><input type="radio" name="timeline" value="Exploratory" /><span>EXPLORATORY</span></label>
+                </div>
+                <span class="field__error" role="alert"></span>
+              </fieldset>
+
+              <div class="field" data-field="message">
+                <label for="f-message" class="field__label">
+                  <span class="field__num">06</span>
+                  <span>THE PROMPT</span>
+                </label>
+                <div class="field__input-wrap">
+                  <textarea
+                    id="f-message"
+                    name="message"
+                    rows="4"
+                    placeholder="Constraints, problem statement, links, or role details..."
+                    required
+                  ></textarea>
+                </div>
+                <span class="field__error" role="alert"></span>
+              </div>
+
+              <div class="brief-form__actions">
+                <button type="submit" id="brief-submit" class="btn btn--amber brief-submit" data-no-roll>
+                  <span id="brief-submit-fill" class="brief-submit__fill" aria-hidden="true"></span>
+                  <span id="brief-submit-label" class="brief-submit__label">RUN PROMPT ↗</span>
+                </button>
+                <button type="button" id="brief-copy-secondary" class="btn">
+                  COPY EMAIL
+                </button>
+              </div>
+              <span id="brief-mode-note" class="mono brief-form__mode">FALLBACK: PRE-FILLED MAILTO</span>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 08. FOOTER: <EOS> GENERATION COMPLETE (PROXIMITY VARIABLE TYPE) -->
+    <footer id="footer" class="site-footer" role="contentinfo">
+      <div class="container eos__wrap">
+        <div class="eos__tag mono">
+          <span class="eos__token">&lt;EOS&gt;</span>
+          <span>GENERATION COMPLETE · 1 PORTFOLIO · 0 HALLUCINATIONS</span>
+        </div>
+        <p id="eos-name" class="eos__name" aria-label="Rajashekar Reddy">RAJASHEKAR REDDY</p>
+      </div>
+
+      <div class="container footer__bar">
+        <div class="footer__links">
+          <a
+            id="footer-github"
+            href="https://github.com/rxp017"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer__link"
+            data-scramble-hover
+            data-magnetic
+          >
+            GITHUB ↗
+          </a>
+          <a
+            id="footer-linkedin"
+            href="https://www.linkedin.com/in/rajashekar-reddy-danda/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer__link"
+            data-scramble-hover
+            data-magnetic
+          >
+            LINKEDIN ↗
+          </a>
+          <button type="button" id="footer-copy-email" class="footer__link" data-scramble-hover data-magnetic>
+            COPY EMAIL
+          </button>
+        </div>
+
+        <div class="footer__right">
+          <div class="footer__meta mono">
+            <span title="Try typing this on your keyboard">↑↑↓↓←→←→BA</span>
+            <span>© 2026 RAJASHEKAR REDDY DANDA</span>
+          </div>
+          <button type="button" id="footer-run-again" class="btn btn--amber btn--sm" data-cursor="RUN AGAIN">
+            RUN AGAIN ↺
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Full-Screen Case File Overlay (Paper, Clip-Path Wipe) -->
+    <div
+      id="casefile"
+      class="casefile"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="casefile-title"
+      data-lenis-prevent
+      hidden
+    >
+      <div class="casefile__topbar">
+        <span id="casefile-code" class="mono">CASE FILE · CKPT-01</span>
+        <button type="button" id="casefile-close" class="btn btn--ink btn--sm" aria-label="Close case file">
+          ESC ✕
+        </button>
+      </div>
+
+      <div id="casefile-body" class="casefile__body">
+        <div class="casefile__grid">
+          <div class="casefile__left">
+            <div class="halftone casefile__art">
+              <div id="casefile-art-plate" class="halftone__plate">
+                <canvas id="casefile-canvas" role="img" aria-label="Project studio prop"></canvas>
+              </div>
+            </div>
+            <div id="casefile-credits" class="casefile__credits" hidden></div>
+            <div id="casefile-links" class="casefile__links"></div>
+          </div>
+
+          <div class="casefile__right">
+            <div>
+              <span id="casefile-alias" class="mono" style="color: var(--muted-on-paper);"></span>
+              <h2 id="casefile-title" class="disp casefile__title" data-no-split></h2>
+              <p id="casefile-tagline" class="casefile__tagline"></p>
+              <div class="casefile__meta mono">
+                <span id="casefile-role"></span>
+                <span id="casefile-year"></span>
+              </div>
+            </div>
+
+            <div class="casefile__block">
+              <h3 class="mono casefile__label">PROBLEM</h3>
+              <p id="casefile-problem" class="casefile__text"></p>
+            </div>
+
+            <div class="casefile__block">
+              <h3 class="mono casefile__label">SYSTEM</h3>
+              <p id="casefile-summary" class="casefile__text"></p>
+            </div>
+
+            <div class="casefile__block">
+              <h3 class="mono casefile__label">ARCHITECTURE NOTES</h3>
+              <ol id="casefile-arch" class="casefile__arch"></ol>
+            </div>
+
+            <div class="casefile__block">
+              <h3 class="mono casefile__label">STACK (HOVER OR FOCUS FOR NOTES)</h3>
+              <div id="casefile-stack" class="casefile__stack"></div>
+            </div>
+
+            <div class="casefile__chart-card">
+              <div class="casefile__chart-head">
+                <div>
+                  <span class="mono casefile__label">TELEMETRY</span>
+                  <p id="casefile-chart-title" class="casefile__chart-title"></p>
+                </div>
+                <span id="casefile-badge" class="casefile__badge" hidden>ILLUSTRATIVE · EDIT IN profile.js</span>
+              </div>
+              <div class="casefile__chart-wrap">
+                <canvas id="casefile-chart" aria-label="Project benchmark chart"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="casefile__footer">
+          <button type="button" id="casefile-prev" class="btn btn--paper-outline btn--sm">← PREV CASE</button>
+          <button type="button" id="casefile-next" class="btn btn--paper-outline btn--sm">NEXT CASE →</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Shared Floating UI Tooltip -->
+    <div id="floating-tooltip" class="floating-tooltip" role="tooltip" hidden>
+      <div id="floating-tooltip-text"></div>
+      <div id="floating-tooltip-arrow" class="floating-tooltip__arrow"></div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

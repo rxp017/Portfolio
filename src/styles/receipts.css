@@ -1,0 +1,316 @@
+.receipts-sec {
+  position: relative;
+  background: var(--ink);
+  color: var(--paper);
+  padding-block: clamp(72px, 8vw, 120px);
+}
+
+.receipts__layout {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+/* Sticky Left Tally Column */
+.receipts__tally {
+  position: sticky;
+  top: calc(var(--nav-total) + 28px);
+  display: grid;
+  gap: 28px;
+}
+
+.tally__kicker {
+  color: var(--muted-on-ink);
+}
+
+.tally__hero {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--rule-on-ink-strong);
+}
+
+.tally__giant {
+  font-size: clamp(84px, 11vw, 152px);
+  line-height: 0.82;
+  color: var(--amber);
+}
+
+.tally__unit {
+  color: var(--muted-on-ink);
+}
+
+.tally__bars {
+  display: grid;
+  gap: 18px;
+}
+
+.tally-row {
+  display: grid;
+  gap: 7px;
+}
+
+.tally-row__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  color: var(--paper);
+}
+
+.tally-row__num {
+  font-size: 18px;
+}
+
+/* Proportional trackless amber bar */
+.tally-row__bar {
+  height: 6px;
+  background: var(--amber);
+}
+
+/* Right Thermal Receipt Printer Strip */
+.printer-slot {
+  width: min(520px, 100%);
+  justify-self: end;
+}
+
+.printer-slot__bezel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--ink-2);
+  border: 1px solid var(--rule-on-ink-strong);
+  border-bottom: 3px solid var(--amber);
+}
+
+.printer-led-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.printer-led {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+}
+
+.printer-led.is-printing {
+  background: var(--amber);
+  animation: printer-blink 0.26s steps(2, start) infinite;
+}
+
+@keyframes printer-blink {
+  50% { opacity: 0.2; }
+}
+
+.printer-feed {
+  overflow: hidden;
+  padding-bottom: 12px;
+}
+
+.thermal {
+  position: relative;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 28px 24px 36px;
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Pure CSS Zigzag Thermal Paper Tear Edge (conic-gradient triangles) */
+.thermal::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -10px;
+  height: 10px;
+  background:
+    conic-gradient(from -45deg at 50% 0, var(--paper) 90deg, transparent 0) 0 0 / 16px 10px repeat-x;
+  pointer-events: none;
+}
+
+.thermal__head {
+  text-align: center;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed var(--rule-on-paper-strong);
+}
+
+.thermal__store {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.thermal__sub {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: var(--muted-on-paper);
+}
+
+.thermal__filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--rule-on-paper-strong);
+}
+
+.receipt-filter {
+  border: 0;
+  background: transparent;
+  color: var(--muted-on-paper);
+  font-family: var(--ff-mono);
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 7px;
+  cursor: pointer;
+  transition: background-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.receipt-filter:hover {
+  color: var(--ink);
+}
+
+.receipt-filter.is-active {
+  background: var(--ink);
+  color: var(--amber);
+}
+
+.thermal__items {
+  list-style: none;
+  margin: 0;
+  padding: 12px 0;
+  border-bottom: 1px dashed var(--rule-on-paper-strong);
+  display: grid;
+  gap: 12px;
+  overflow: hidden;
+}
+
+.thermal-item {
+  padding: 4px 6px;
+  margin-inline: -6px;
+  transition: background-color 0.18s var(--ease);
+}
+
+.thermal-item__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.thermal-item__main {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.thermal-item__dots {
+  flex: 1;
+  border-bottom: 1px dotted var(--rule-on-paper-strong);
+  min-width: 12px;
+  transition: border-color 0.18s var(--ease);
+}
+
+.thermal-item__badge {
+  padding: 1px 5px;
+  background: var(--amber);
+  color: var(--ink);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  transform: translateX(6px);
+  transition: opacity 0.18s var(--ease), transform 0.2s var(--ease);
+}
+
+.thermal-item__qty {
+  color: var(--ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .thermal-item:hover {
+    background: color-mix(in srgb, var(--amber) 14%, transparent);
+  }
+  .thermal-item:hover .thermal-item__dots {
+    border-bottom-color: var(--amber);
+  }
+  .thermal-item:hover .thermal-item__badge {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.thermal-item__sub {
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--muted-on-paper);
+}
+
+.thermal__totals {
+  padding: 14px 0;
+  border-bottom: 1px dashed var(--rule-on-paper-strong);
+  display: grid;
+  gap: 6px;
+}
+
+.thermal__tot-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.thermal__tot-row--grand {
+  font-size: 14px;
+  font-weight: 700;
+  padding-top: 4px;
+}
+
+.thermal__barcode {
+  margin: 18px auto 10px;
+  height: 44px;
+  width: 84%;
+  background-image: repeating-linear-gradient(
+    90deg,
+    var(--ink) 0 2px,
+    transparent 2px 4px,
+    var(--ink) 4px 5px,
+    transparent 5px 8px,
+    var(--ink) 8px 11px,
+    transparent 11px 13px,
+    var(--ink) 13px 14px,
+    transparent 14px 18px,
+    var(--ink) 18px 21px,
+    transparent 21px 23px
+  );
+}
+
+.thermal__thanks {
+  text-align: center;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--muted-on-paper);
+  margin: 0;
+}
+
+@media (max-width: 880px) {
+  .receipts__layout {
+    grid-template-columns: 1fr;
+  }
+  .receipts__tally {
+    position: relative;
+    top: 0;
+  }
+  .printer-slot {
+    justify-self: center;
+  }
+}

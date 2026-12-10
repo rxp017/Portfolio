@@ -1,0 +1,238 @@
+.casefile {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-case);
+  background: var(--paper);
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 0.65s var(--ease-io);
+}
+
+.casefile.is-open {
+  clip-path: inset(0 0 0 0);
+}
+
+.casefile.is-closing {
+  transition-duration: 0.45s;
+}
+
+.casefile__topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px var(--gutter);
+  border-bottom: 2px solid var(--ink);
+  background: var(--paper);
+  flex-shrink: 0;
+}
+
+.casefile__body {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: clamp(24px, 4vw, 52px) var(--gutter) 56px;
+}
+
+.casefile__grid {
+  width: min(var(--max-w), 100%);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(260px, 5fr) minmax(0, 7fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+
+.casefile__left {
+  position: sticky;
+  top: 24px;
+  display: grid;
+  gap: 22px;
+}
+
+.casefile__art {
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 1;
+}
+
+.casefile__art .halftone__plate {
+  width: 100%;
+  height: 100%;
+}
+
+.casefile__left,
+.casefile__right {
+  min-width: 0;
+}
+
+.casefile__credits {
+  padding: 14px 16px;
+  background: var(--ink);
+  color: var(--amber);
+  font-family: var(--ff-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.casefile__right {
+  display: grid;
+  gap: 28px;
+}
+
+.casefile__title {
+  margin: 0;
+  font-size: clamp(44px, 6.4vw, 96px);
+  color: var(--ink);
+}
+
+.casefile__tagline {
+  margin: 12px 0 0;
+  font-size: var(--fs-lead);
+  line-height: 1.4;
+  color: var(--muted-on-paper);
+}
+
+.casefile__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule-on-paper-strong);
+  color: var(--muted-on-paper);
+}
+
+.casefile__block {
+  display: grid;
+  gap: 10px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule-on-paper);
+}
+
+.casefile__label {
+  margin: 0;
+  color: var(--muted-on-paper);
+}
+
+.casefile__text {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--ink);
+}
+
+.casefile__arch {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.casefile__arch li {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 12px;
+  align-items: baseline;
+  font-size: 15px;
+  line-height: 1.52;
+}
+
+.casefile__arch-num {
+  color: var(--ink);
+  background: var(--amber);
+  padding: 2px 6px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.casefile__stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.stack-chip {
+  padding: 8px 12px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  color: var(--ink);
+  font-family: var(--ff-mono);
+  font-size: 11.5px;
+  cursor: help;
+  transition: background-color 0.18s var(--ease), color 0.18s var(--ease);
+}
+
+.stack-chip:hover,
+.stack-chip:focus-visible {
+  background: var(--ink);
+  color: var(--amber);
+}
+
+.casefile__chart-card {
+  padding: 20px;
+  border: 1px solid var(--ink);
+  background: var(--paper-2);
+}
+
+.casefile__chart-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.casefile__chart-title {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.casefile__badge {
+  padding: 4px 8px;
+  background: var(--ink);
+  color: var(--amber);
+  font-family: var(--ff-mono);
+  font-size: 10px;
+  letter-spacing: 0.06em;
+}
+
+.casefile__chart-wrap {
+  position: relative;
+  height: 250px;
+}
+
+.casefile__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.casefile__footer {
+  width: min(var(--max-w), 100%);
+  margin: 44px auto 0;
+  padding-top: 20px;
+  border-top: 2px solid var(--ink);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+@media (max-width: 860px) {
+  .casefile__grid {
+    grid-template-columns: 1fr;
+  }
+  .casefile__left {
+    position: relative;
+    top: 0;
+  }
+  .casefile__art {
+    max-width: 300px;
+  }
+}

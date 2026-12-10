@@ -1,0 +1,54 @@
+:root {
+  /* Locked "Inference Room" Palette (Zero blue, zero glass, zero gradients) */
+  --ink: #0E0E0C;
+  --ink-2: #1A1A17;
+  --paper: #EDEBE4;
+  --paper-2: #E4E1D8;
+  --amber: #FFB21A;
+  --dot: #262622;
+  --green: #3CD070;
+
+  /* AA-safe muted mixes (64-68% for body legibility) */
+  --muted-on-ink: color-mix(in srgb, var(--paper) 66%, transparent);
+  --muted-on-paper: color-mix(in srgb, var(--ink) 64%, transparent);
+  --rule-on-ink: color-mix(in srgb, var(--paper) 18%, transparent);
+  --rule-on-ink-strong: color-mix(in srgb, var(--paper) 38%, transparent);
+  --rule-on-paper: color-mix(in srgb, var(--ink) 18%, transparent);
+  --rule-on-paper-strong: color-mix(in srgb, var(--ink) 40%, transparent);
+
+  /* Self-hosted Variable Typography (Zero serif!) */
+  --ff-display: "Archivo Variable", "Arial Narrow", Arial, sans-serif;
+  --ff-body: "Geist Variable", system-ui, -apple-system, sans-serif;
+  --ff-mono: "Geist Mono Variable", ui-monospace, SFMono-Regular, monospace;
+  --ff-led: "Doto Variable", "Geist Mono Variable", monospace;
+
+  /* Type scale */
+  --fs-micro: 11px;
+  --fs-small: 13px;
+  --fs-body: 16px;
+  --fs-lead: clamp(17px, 1.35vw, 21px);
+  --fs-h3: clamp(24px, 2.4vw, 38px);
+  --fs-h2: clamp(42px, 5.6vw, 88px);
+  --fs-h1: clamp(50px, 7.2vw, 128px);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  --ease-io: cubic-bezier(0.7, 0, 0.2, 1);
+  --ease-wipe: cubic-bezier(0.87, 0, 0.13, 1);
+
+  /* Layout */
+  --nav-h: 64px;
+  --ruler-h: 12px;
+  --nav-total: 76px;
+  --gutter: clamp(16px, 2.6vw, 40px);
+  --max-w: 1400px;
+
+  /* Layers */
+  --z-base: 1;
+  --z-nav: 200;
+  --z-menu: 300;
+  --z-case: 450;
+  --z-tooltip: 700;
+  --z-grain: 900;
+  --z-loader: 1000;
+}
